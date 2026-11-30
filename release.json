@@ -2,11 +2,11 @@
   "releaseDate": "2026-11-30",
   "timezone": "Asia/Jakarta",
   "sourceReview": "Selected source-reviewed research; original publication and effective dates retained",
-  "reviewedDevelopmentsAdded": 22,
+  "reviewedDevelopmentsAdded": 25,
   "macroObservationsAdded": 28,
   "marketMeasuresAdded": 6,
   "peerPerformanceMetricsAdded": 6,
-  "publicReportVintagesAdded": 12,
+  "publicReportVintagesAdded": 18,
   "modelVintage": "2026-10-13",
   "coverageLimitations": [
     "Selected source-reviewed refresh through 30 November, not complete review of all 359 registry entries.",
@@ -17,11 +17,11 @@
     "Original publisher access limitations and namesake exclusions remain. Research metadata is not article verification."
   ],
   "assets": {
-    "startup": "data/startup-875069aa55bc.json.gz",
-    "startupBytes": 645967,
-    "startupSha256": "7ed71dccef9bd8feb2c069ffe0ee478de17c2db44548bdf60f5c989a343579c3",
-    "script": "assets/cockpit.867b043f95d6.js",
-    "scriptSha256": "867b043f95d6f8bf8f98590047ceb265306e2fbfb4cf4d765706c27cbd42f0f1"
+    "startup": "data/startup-cf76dade5a13.json.gz",
+    "startupBytes": 652679,
+    "startupSha256": "e69749ef093ef13f781262e99d359bbc5a7e0176349656d8965ad334fc1fe11b",
+    "script": "assets/cockpit.95b2ae11b26a.js",
+    "scriptSha256": "95b2ae11b26af4e16edf114e41ba94e661365cd1edcca6ef0a0bca07669dfe26"
   },
   "checks": {
     "corporate-actions": true,
@@ -37,9 +37,15 @@
     "global-editorial": true,
     "company-coverage": true,
     "beta-estimation": true,
+    "monitor-publication": true,
     "coverage-counts": true,
     "valuation-inputs": true,
     "lazy-signal-feed": true,
     "global-research-tools": true
-  }
+  },
+  "newlyPublishedBackfillIds": [
+    "smbc-go-private-plan-20261120",
+    "smbc-ajaib-mou-20261125",
+    "bi-fx-partner-amendment-20261117"
+  ]
 }

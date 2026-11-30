@@ -32,10 +32,10 @@ function unpackStartup(wire){
 }
 async function loadStartup(){
   if('DecompressionStream' in window){
-    try{const blob=await startupResponse('data/startup-875069aa55bc.json.gz');return unpackStartup(JSON.parse(await new Response(blob.stream().pipeThrough(new DecompressionStream('gzip'))).text()))}
+    try{const blob=await startupResponse('data/startup-cf76dade5a13.json.gz');return unpackStartup(JSON.parse(await new Response(blob.stream().pipeThrough(new DecompressionStream('gzip'))).text()))}
     catch(error){loadingText('Opening compatible research snapshot…')}
   }
-  return unpackStartup(JSON.parse(await (await startupResponse('data/startup-875069aa55bc.json')).text()));
+  return unpackStartup(JSON.parse(await (await startupResponse('data/startup-cf76dade5a13.json')).text()));
 }
 const {D,VERIFIED,WORKBOOK}=await loadStartup();
 loadingText('Preparing your decision brief…');

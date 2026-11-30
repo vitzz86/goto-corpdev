@@ -12,7 +12,7 @@
       "definition": "Indicator records, each with its own period and evidence status; not all are current observations."
     },
     "policy": {
-      "count": 21,
+      "count": 22,
       "unit": "Policy records",
       "definition": "Policy watch entries; effective, proposed and pending statuses remain separate."
     },
@@ -42,12 +42,12 @@
       "definition": "Unique companies in the analyst screening pipeline; not signed deals, seller intent or confirmed valuations."
     },
     "feed": {
-      "count": 8634,
+      "count": 8637,
       "unit": "2026 signal records",
-      "definition": "2,451 curated 2026 records + 6,183 additional archive leads. Archive URLs already in curated records are counted once. 183 curated records are source-reviewed; discovery headlines are not verified events."
+      "definition": "2,454 curated 2026 records + 6,183 additional archive leads. Archive URLs already in curated records are counted once. 186 curated records are source-reviewed; discovery headlines are not verified events."
     },
     "research": {
-      "count": 317,
+      "count": 323,
       "unit": "Library entries",
       "definition": "Distinct report/source entries after duplicate summaries and report links are reconciled. The count includes unreviewed reference entries, not only reviewed PDFs."
     }
@@ -130,8 +130,8 @@
       "sea"
     ],
     "recentReviewSamples": 12683,
-    "reviewedResearch": 130,
-    "reviewed2026Signals": 183,
+    "reviewedResearch": 136,
+    "reviewed2026Signals": 186,
     "changes": [
       {
         "collection": "Research library",
@@ -206,6 +206,21 @@
       {
         "collection": "Research library",
         "title": "Grab Holdings / SoftBank Group: Joint Development Agreements for AI Infrastructure in Malaysia · 2026-11-09",
+        "reason": "Duplicate report / source entry; reviewed summary takes precedence."
+      },
+      {
+        "collection": "Research library",
+        "title": "PT Bank SMBC Indonesia Tbk: S.102/CCS/XI/2026: proposed go-private and delisting · 2026-11-20",
+        "reason": "Duplicate report / source entry; reviewed summary takes precedence."
+      },
+      {
+        "collection": "Research library",
+        "title": "PT Bank SMBC Indonesia Tbk: SMBC Indonesia and Ajaib explore integrated banking and investment services · 2026-11-25",
+        "reason": "Duplicate report / source entry; reviewed summary takes precedence."
+      },
+      {
+        "collection": "Research library",
+        "title": "Bank Indonesia: PADG38/2026: amendments to FX hedging through partner banks · 2026-11-17",
         "reason": "Duplicate report / source entry; reviewed summary takes precedence."
       },
       {
