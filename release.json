@@ -1,0 +1,45 @@
+{
+  "releaseDate": "2026-11-30",
+  "timezone": "Asia/Jakarta",
+  "sourceReview": "Selected source-reviewed research; original publication and effective dates retained",
+  "reviewedDevelopmentsAdded": 22,
+  "macroObservationsAdded": 28,
+  "marketMeasuresAdded": 6,
+  "peerPerformanceMetricsAdded": 6,
+  "publicReportVintagesAdded": 12,
+  "modelVintage": "2026-10-13",
+  "coverageLimitations": [
+    "Selected source-reviewed refresh through 30 November, not complete review of all 359 registry entries.",
+    "Each market quote, economic observation and company result retains its own timestamp or reporting period. Current sessions are excluded from historical close comparisons.",
+    "November treasury totals remain secondary; no completed cancellation or legal share-count adjustment inferred.",
+    "Broker targets and forecasts remain opinions. Workbook cash flows, WACC, beta and valuation assumptions retain their original model vintage.",
+    "Customer reviews and unrefreshed historical series retain earlier coverage dates; gaps are not interpolated.",
+    "Original publisher access limitations and namesake exclusions remain. Research metadata is not article verification."
+  ],
+  "assets": {
+    "startup": "data/startup-4c8ef1cdfa22.json.gz",
+    "startupBytes": 646105,
+    "startupSha256": "d9f1711f12ec179c29725c44bc746fddb1b4a12d0512393103102ff510237010",
+    "script": "assets/cockpit.dd8fde0f1e1e.js",
+    "scriptSha256": "dd8fde0f1e1ed66b264bad598a20bf5831da6b9b3e727674fbe6e5da3b29e93e"
+  },
+  "checks": {
+    "corporate-actions": true,
+    "macro-drivers": true,
+    "insight-workspaces": true,
+    "startup-performance": true,
+    "global-briefing": true,
+    "global-benchmarks": true,
+    "market-intelligence": true,
+    "market-share": true,
+    "source-network": true,
+    "news-relevance": true,
+    "global-editorial": true,
+    "company-coverage": true,
+    "beta-estimation": true,
+    "coverage-counts": true,
+    "valuation-inputs": true,
+    "lazy-signal-feed": true,
+    "global-research-tools": true
+  }
+}
