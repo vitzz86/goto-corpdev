@@ -17,11 +17,11 @@
     "Original publisher access limitations and namesake exclusions remain. Research metadata is not article verification."
   ],
   "assets": {
-    "startup": "data/startup-4c8ef1cdfa22.json.gz",
-    "startupBytes": 646105,
-    "startupSha256": "d9f1711f12ec179c29725c44bc746fddb1b4a12d0512393103102ff510237010",
-    "script": "assets/cockpit.dd8fde0f1e1e.js",
-    "scriptSha256": "dd8fde0f1e1ed66b264bad598a20bf5831da6b9b3e727674fbe6e5da3b29e93e"
+    "startup": "data/startup-875069aa55bc.json.gz",
+    "startupBytes": 645967,
+    "startupSha256": "7ed71dccef9bd8feb2c069ffe0ee478de17c2db44548bdf60f5c989a343579c3",
+    "script": "assets/cockpit.867b043f95d6.js",
+    "scriptSha256": "867b043f95d6f8bf8f98590047ceb265306e2fbfb4cf4d765706c27cbd42f0f1"
   },
   "checks": {
     "corporate-actions": true,
